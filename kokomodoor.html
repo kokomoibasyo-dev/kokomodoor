@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>“学校に行けない”から始まる未来だって、ちゃんとある。｜ここも</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        /*
+         * ロゴのトーンに合わせたカスタムカラーとフォント設定
+         * メインカラー: 濃い緑 (Growth/Reliability)
+         * アクセント: 明るいライムグリーン (New life/Hope)
+         * 背景: 優しいオフホワイト/ベージュ系 (Warmth/Safety)
+         */
+        body {
+            font-family: "Inter", "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+            scroll-behavior: smooth;
+            background-color: #fcfcfc; /* ロゴのベージュに近い、ごく薄い色 */
+        }
+        /* Custom Tailwind Configuration (using JIT syntax for specific colors) */
+        .text-cocomo-green { color: #0B7D14; } /* ロゴの濃い緑 */
+        .bg-cocomo-green { background-color: #0B7D14; }
+        .hover\:bg-cocomo-green-dark:hover { background-color: #08660F; }
+        .text-cocomo-light { color: #5DAD5D; } /* ロゴの明るい緑 */
+
+        /* Custom pattern for section dividers - Updated to reflect growth */
+        .divider {
+            position: relative;
+            height: 1px;
+            background: linear-gradient(to right, #e5e7eb, #d1d5db, #e5e7eb);
+            margin: 4rem 0;
+            overflow: visible;
+        }
+        .divider::before {
+            content: "🌿"; /* 新芽/成長のアイコン */
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: #fcfcfc;
+            color: #5DAD5D;
+            padding: 0 1rem;
+            font-size: 1.5rem;
+        }
+        /* For a slightly rounded look, we'll use rounded-xl and rounded-2xl heavily */
+    </style>
+</head>
+<body class="text-gray-800 antialiased">
+
+    <!-- Header / Navigation (Green tone) -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            <h1 class="text-2xl font-extrabold text-cocomo-green tracking-tight">ここも - cocomo <span class="text-cocomo-light">🌿</span></h1>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#philosophy" class="hover:text-cocomo-green transition duration-300">理念</a>
+                <a href="#current" class="hover:text-cocomo-green transition duration-300">現在の活動</a>
+                <a href="#vision" class="hover:text-cocomo-green transition duration-300">未来のビジョン</a>
+                <a href="#contact" class="px-4 py-2 bg-cocomo-green text-white rounded-full shadow-lg hover:bg-cocomo-green-dark transition duration-300">応援・お問い合わせ</a>
+            </nav>
+            <button class="md:hidden text-gray-600 hover:text-cocomo-green transition duration-300">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. ヒーローセクション (温かさ、共感) -->
+        <section id="hero" class="relative overflow-hidden bg-white pt-24 pb-16 md:pt-32 md:pb-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2">
+                    <p class="text-xl font-medium text-cocomo-light mb-4 tracking-wider">不安な日々に、確かな灯りを。</p>
+                    <h2 class="text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight mb-8">
+                        “学校に行けない”から始まる<br class="hidden sm:inline">
+                        <span class="text-cocomo-green">未来だって、ちゃんとある。</span>
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-10">
+                        ここもは、不登校を選んだ子どもと、その隣に立つ親御さんが、<br>
+                        誰にも気兼ねなく、安心して呼吸できる“第3の場所”です。
+                    </p>
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                        <a href="#contact" class="w-full sm:w-auto px-8 py-4 bg-cocomo-green text-white text-lg font-semibold rounded-xl shadow-xl hover:bg-cocomo-green-dark transition duration-300 transform hover:scale-[1.02]">
+                            見学・説明会に申し込む
+                        </a>
+                        <a href="#vision" class="w-full sm:w-auto px-8 py-4 bg-white text-cocomo-green text-lg font-semibold rounded-xl border-2 border-cocomo-green shadow-md hover:bg-green-50 transition duration-300">
+                            ビジョン（未来図）を見る
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 mt-12 md:mt-0 md:pl-16">
+                    <!-- Image Placeholder: Warm, stick-figure illustration inspired by the logo -->
+                    <img src="https://placehold.co/600x450/F0F8E8/0B7D14?text=Warmth+%26+Trust+Illustration" alt="温かさと信頼を表現するロゴ風のイラスト" class="rounded-2xl shadow-2xl object-cover w-full h-auto">
+                </div>
+            </div>
+        </section>
+
+        <div class="divider max-w-5xl mx-auto"></div>
+
+        <!-- 2. なぜ必要なのか（社会背景）-->
+        <section id="necessity" class="py-16 md:py-24 bg-white">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h3 class="text-4xl font-extrabold text-gray-900 mb-4 text-center">
+                    「見えないSOS」と「社会的損失」
+                </h3>
+                <p class="text-xl text-gray-600 mb-12 text-center max-w-3xl mx-auto">
+                    不登校は、決して「家庭の問題」や「怠け」ではありません。それは、<span class="font-bold text-cocomo-green">子どもが心身を守るための最後のSOS</span>であることが多いのです。
+                </p>
+
+                <div class="space-y-12">
+                    <!-- 子どもと学びの損失 -->
+                    <div class="flex items-start space-x-6 p-6 bg-lime-50 rounded-xl shadow-lg">
+                        <i class="fas fa-school text-3xl text-cocomo-green mt-1"></i>
+                        <div>
+                            <h4 class="text-2xl font-bold text-gray-900 mb-2">選択肢が、あまりにも狭すぎる。</h4>
+                            <p class="text-lg text-gray-700">
+                                「学校に行けない」というだけで、その後の学びの機会や、子どもの人生の選択肢が不当に狭まってしまう現状があります。才能の芽を摘まず、安心して立ち止まり、次のステップに進める場所が必要です。
+                            </p>
+                        </div>
+                    </div>
+                    <!-- 親の孤立と社会的損失 -->
+                    <div class="flex items-start space-x-6 p-6 bg-white rounded-xl shadow-lg border-2 border-green-300">
+                        <i class="fas fa-briefcase text-3xl text-cocomo-green mt-1"></i>
+                        <div>
+                            <h4 class="text-2xl font-bold text-gray-900 mb-2">親の離職は、「企業」と「社会」の損失です。</h4>
+                            <p class="text-lg text-gray-700">
+                                多くの親御さんが精神的負担から孤立し、「孤育て」に陥っています。さらに深刻なのは、<span class="font-bold text-red-600">不登校をきっかけに親が離職するケースが増えている</span>ことです。これは働き盛り世代の労働力を失う「社会的損失」に直結します。
+                            </p>
+                            <p class="mt-4 p-3 bg-gray-100 rounded-lg text-sm italic">
+                                親が安心して働き続けられる環境をつくることは、家庭の収入維持だけでなく、<strong class="text-cocomo-green">企業の生産性維持・向上につながる、社会的リターンの大きな投資</strong>なのです。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider max-w-5xl mx-auto"></div>
+
+        <!-- 3. ここもの理念 -->
+        <section id="philosophy" class="py-16 md:py-24 bg-lime-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <p class="text-lg font-semibold text-cocomo-light mb-3">PHILOSOPHY</p>
+                <h3 class="text-4xl font-extrabold text-gray-900 mb-12">
+                    私たちは、100の言葉を信じる。<br class="hidden sm:inline">
+                    — 学びの主権を、子どもに。
+                </h3>
+
+                <div class="grid md:grid-cols-2 gap-10 text-left">
+                    <!-- 理念の核心 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-xl border-t-4 border-cocomo-green">
+                        <h4 class="text-3xl font-bold text-gray-900 mb-4">レッジョ・エミリアと「学びのプロセス」</h4>
+                        <p class="text-lg text-gray-700 mb-6">
+                            イタリア発祥の教育哲学「レッジョ・エミリア・アプローチ」は、子どもには100通りの表現方法があると考えます。「ここも」もまた、子どもを尊重し、<span class="font-bold text-cocomo-green">「学びの主権」を子ども自身に委ねる</span>ことを基本理念としています。
+                        </p>
+                        <p class="text-lg font-semibold text-gray-800">
+                            【私たちのアプローチ】
+                        </p>
+                        <ul class="mt-2 text-gray-700 space-y-2 list-none p-0">
+                            <li class="flex items-center"><i class="fas fa-chevron-right text-cocomo-light mr-3"></i> 理念①：子どもの学びと育ちの支援</li>
+                            <li class="flex items-center"><i class="fas fa-chevron-right text-cocomo-light mr-3"></i> 理念②：家族支援・在宅ワーク就労支援</li>
+                        </ul>
+                    </div>
+
+                    <!-- ４つのステップ -->
+                    <div class="bg-white p-8 rounded-2xl shadow-xl border-t-4 border-cocomo-green">
+                        <h4 class="text-3xl font-bold text-gray-900 mb-4">安心 → 選択 → つながり → 自分の力で進む</h4>
+                        <ol class="space-y-4 text-lg">
+                            <li class="p-3 bg-green-100 rounded-lg"><span class="font-bold text-cocomo-green">1. 安心:</span> 心と体が休息し、エネルギーを再生する。</li>
+                            <li class="p-3 bg-green-100 rounded-lg"><span class="font-bold text-cocomo-green">2. 選択:</span> 興味・関心に基づいて、自ら「今日やること」を決める。</li>
+                            <li class="p-3 bg-green-100 rounded-lg"><span class="font-bold text-cocomo-green">3. つながり:</span> ゆるやかな大人や仲間との関係の中で、社会性を育む。</li>
+                            <li class="p-3 bg-green-100 rounded-lg"><span class="font-bold text-cocomo-green">4. 進む:</span> 自分の力で、次の未来へ踏み出すレジリエンスを獲得する。</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider max-w-5xl mx-auto"></div>
+
+        <!-- 4. ここもの現在の活動（現状フェーズ）(なかおかしく) -->
+        <section id="current" class="py-16 md:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <p class="text-lg font-semibold text-cocomo-light mb-3 text-center">PHASE 1: CURRENT</p>
+                <h3 class="text-4xl font-extrabold text-gray-900 mb-4 text-center">
+                    週一回の秘密基地。<br class="sm:hidden">公民館で「ガチ自由」をやっています。
+                </h3>
+                <p class="text-xl text-gray-600 mb-12 text-center max-w-4xl mx-auto">
+                    現在は、地域住民の拠点である公民館などを借りて、週に一度の「ゆるくてガチな居場所」を提供しています。<span class="font-bold">「ここにいてもいい」</span>という安心感の確保を最優先しています。
+                </p>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Feature 1: 安心安全 -->
+                    <div class="text-center p-6 bg-lime-50 rounded-xl shadow-lg border-b-4 border-cocomo-green transition duration-300 hover:shadow-xl">
+                        <i class="fas fa-umbrella-beach text-5xl text-cocomo-green mb-4"></i>
+                        <h4 class="text-2xl font-bold mb-3">安心安全の環境</h4>
+                        <p class="text-gray-700">
+                            スタッフは全員、守秘義務と専門知識を持つ経験者。誰かを傷つけたり、無理強いをしたりすることは一切ありません。来て、ただ呼吸をして、<span class="font-bold">疲れたら寝てもOK</span>です。
+                        </p>
+                    </div>
+                    <!-- Feature 2: AI学習サポート -->
+                    <div class="text-center p-6 bg-white rounded-xl shadow-lg border-b-4 border-cocomo-green transition duration-300 hover:shadow-xl">
+                        <i class="fas fa-laptop-code text-5xl text-cocomo-green mb-4"></i>
+                        <h4 class="text-2xl font-bold mb-3">AI学習サポートと自由時間</h4>
+                        <p class="text-gray-700">
+                            プログラミングやAIを活用した探究学習サポートを提供。一方で、ガチでボードゲームをする、ひたすら読書をする、仲間としょうもない話で笑うなど、<span class="font-bold">過ごし方は完全に自由</span>です。
+                        </p>
+                    </div>
+                    <!-- Feature 3: 金銭負担の最小化 -->
+                    <div class="text-center p-6 bg-lime-50 rounded-xl shadow-lg border-b-4 border-cocomo-green transition duration-300 hover:shadow-xl">
+                        <i class="fas fa-hand-holding-dollar text-5xl text-cocomo-green mb-4"></i>
+                        <h4 class="text-2xl font-bold mb-3">金銭負担を最小限に</h4>
+                        <p class="text-gray-700">
+                            保護者の方の経済的負担を軽減するため、現在は公民館の利用やスタッフのボランティアベースでの運営を心がけています。無理なく、<span class="font-bold">長く寄り添える仕組み</span>を目指します。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <div class="divider max-w-5xl mx-auto"></div>
+
+        <!-- 5. ここもで得られる変化（ビフォー→アフター）-->
+        <section id="results" class="py-16 md:py-24 bg-lime-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h3 class="text-4xl font-extrabold text-gray-900 mb-12 text-center">
+                    ビフォー → アフター：<br class="sm:hidden">
+                    「ここも」で得られる、確かな変化。
+                </h3>
+                
+                <div class="grid md:grid-cols-2 gap-12">
+                    <!-- 子どもの変化 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-2xl border-l-8 border-cocomo-green">
+                        <h4 class="text-3xl font-bold text-gray-900 mb-6 flex items-center"><i class="fas fa-child text-cocomo-green mr-3"></i> 子どもが得る変化</h4>
+                        <ul class="space-y-4 text-lg text-gray-700 list-disc pl-6">
+                            <li><span class="font-bold text-gray-900">安心感・自己肯定感：</span> 自分を否定せず、「そのままの自分」でいられる感覚。</li>
+                            <li><span class="font-bold text-gray-900">探究心：</span> 押し付けられた勉強ではなく、内から湧き出る好奇心に基づく学び。</li>
+                            <li><span class="font-bold text-gray-900">レジリエンス：</span> 困難な状況から立ち直る心の回復力。</li>
+                        </ul>
+                    </div>
+                    <!-- 親の変化 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-2xl border-l-8 border-cocomo-green">
+                        <h4 class="text-3xl font-bold text-gray-900 mb-6 flex items-center"><i class="fas fa-user-tie text-cocomo-green mr-3"></i> 保護者が得る変化</h4>
+                        <ul class="space-y-4 text-lg text-gray-700 list-disc pl-6">
+                            <li><span class="font-bold text-gray-900">休息・つながり：</span> 誰にも言えなかった悩みを分かち合い、孤育てから解放される。</li>
+                            <li><span class="font-bold text-gray-900">働ける選択肢：</span> コワーキングや在宅ワーク支援により、キャリアを諦めずに済む。</li>
+                            <li><span class="font-bold text-gray-900">メンタル再生：</span> 親自身の精神的なゆとりと、仕事への集中力向上。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. プログラム紹介 (選抜) -->
+        <section id="programs" class="py-16 md:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h3 class="text-4xl font-extrabold text-gray-900 mb-12 text-center">
+                    未来の扉をノックする、ユニークなプログラム。
+                </h3>
+                <div class="grid lg:grid-cols-4 md:grid-cols-2 gap-6">
+
+                    <!-- Program 1: 子どもガチ店長 -->
+                    <div class="p-5 border-2 border-green-300 rounded-xl hover:shadow-lg transition duration-300">
+                        <i class="fas fa-store text-3xl text-cocomo-green mb-3"></i>
+                        <h4 class="font-bold text-xl mb-2">子どもガチ店長／マイクロ起業体験</h4>
+                        <p class="text-gray-600 text-sm">商品の企画、仕入れ、販売までを体験。失敗も成功も、全てが「生きた経済」の学びになります。</p>
+                    </div>
+
+                    <!-- Program 2: Vtuber体験 -->
+                    <div class="p-5 border-2 border-green-300 rounded-xl hover:shadow-lg transition duration-300">
+                        <i class="fas fa-video text-3xl text-cocomo-green mb-3"></i>
+                        <h4 class="font-bold text-xl mb-2">Vtuber体験（mocopi利用）</h4>
+                        <p class="text-gray-600 text-sm">最新技術で自分のアバターを作り、表現を体験。社会との新しい関わり方を実験します。</p>
+                    </div>
+
+                    <!-- Program 3: AI×家庭学習支援 -->
+                    <div class="p-5 border-2 border-green-300 rounded-xl hover:shadow-lg transition duration-300">
+                        <i class="fas fa-robot text-3xl text-cocomo-green mb-3"></i>
+                        <h4 class="font-bold text-xl mb-2">AI×家庭学習支援モデル</h4>
+                        <p class="text-gray-600 text-sm">AIチューターを利用し、自己ペースでの学習をサポート。学校の進度にとらわれません。</p>
+                    </div>
+
+                    <!-- Program 4: ラーケーション企画 -->
+                    <div class="p-5 border-2 border-green-300 rounded-xl hover:shadow-lg transition duration-300">
+                        <i class="fas fa-plane-departure text-3xl text-cocomo-green mb-3"></i>
+                        <h4 class="font-bold text-xl mb-2">ラーケーション企画（学習旅）</h4>
+                        <p class="text-gray-600 text-sm">沖縄など、異文化での体験型学習を計画。座学ではない「世界の学び」に触れる機会を提供。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider max-w-5xl mx-auto"></div>
+
+        <!-- 7. 将来的なビジョン（未来フェーズ）(しまい尊く) -->
+        <section id="vision" class="py-16 md:py-24 bg-lime-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <p class="text-lg font-semibold text-cocomo-light mb-3">PHASE 2: THE FUTURE</p>
+                <h3 class="text-4xl font-extrabold text-gray-900 mb-4">
+                    古民家を改修し、地域に根差す<br class="hidden sm:inline">
+                    「共育（きょういく）」コミュニティへ。
+                </h3>
+                <p class="text-xl text-gray-600 mb-12 max-w-4xl mx-auto">
+                    私たちの真のゴールは、点としての居場所ではなく、地域全体が子どもを育む「共育」の循環を生み出す、**永続的なコミュニティ拠点**です。
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-10 text-left">
+                    <!-- 子どもと地域の関わり -->
+                    <div class="p-8 bg-white rounded-2xl shadow-xl border-t-4 border-cocomo-green">
+                        <h4 class="text-3xl font-bold text-gray-900 mb-4 flex items-center"><i class="fas fa-home text-cocomo-green mr-3"></i> 古民家とマイクロビジネス</h4>
+                        <p class="text-lg text-gray-700 mb-4">
+                            古民家を改修し、子どもたちが「ガチ店長」として運営するカフェや、地域の大人たちがゆるく関わり合うワークショップスペースを併設します。学びは教室の外にあります。
+                        </p>
+                        <ul class="list-disc pl-5 text-gray-700 space-y-1 text-sm">
+                            <li>子どもたちのマイクロ起業・職業体験の場</li>
+                            <li>地域のシニアや専門家とのゆるやかな交流</li>
+                        </ul>
+                    </div>
+                    <!-- 親のキャリア支援 -->
+                    <div class="p-8 bg-white rounded-2xl shadow-xl border-t-4 border-cocomo-green">
+                        <h4 class="text-3xl font-bold text-gray-900 mb-4 flex items-center"><i class="fas fa-laptop text-cocomo-green mr-3"></i> 親向けコワーキング＆就労支援</h4>
+                        <p class="text-lg text-gray-700 mb-4">
+                            子どもが安全な空間で過ごしている間、親御さんは併設されたコワーキングスペースで安心して仕事に集中できます。
+                        </p>
+                        <ul class="list-disc pl-5 text-gray-700 space-y-1 text-sm">
+                            <li>在宅ワーク支援、スキルアップ講座</li>
+                            <li>親のメンタルヘルス安定 → <span class="font-bold text-cocomo-green">企業への生産性リターン</span>を確保</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider max-w-5xl mx-auto"></div>
+
+        <!-- 8. 運営者紹介 -->
+        <section id="founder" class="py-16 md:py-24 bg-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <p class="text-lg font-semibold text-cocomo-light mb-3 text-center">FOUNDER'S MESSAGE</p>
+                <h3 class="text-4xl font-extrabold text-gray-900 mb-12 text-center">
+                    元国語教師の「問い」。<br class="sm:hidden">
+                    なぜ、居場所が必要なのか？
+                </h3>
+                
+                <div class="flex flex-col md:flex-row items-start space-y-6 md:space-y-0 md:space-x-8">
+                    <div class="flex-shrink-0">
+                        <!-- Image Placeholder: Simple portrait of the founder, using the light green background -->
+                        <img src="https://placehold.co/150x150/F0F8E8/0B7D14?text=Founder" alt="運営者（元中学校国語教師）のポートレート" class="rounded-full w-36 h-36 object-cover shadow-lg mx-auto md:mx-0 border-4 border-cocomo-light">
+                        <p class="text-center md:text-left mt-3 font-semibold text-gray-700">田中 陽子 (仮名)</p>
+                        <p class="text-center md:text-left text-sm text-gray-500">運営責任者・レジリエンスカウンセラー</p>
+                    </div>
+                    <div class="flex-grow">
+                        <p class="text-lg text-gray-700 mb-4">
+                            私は中学校の国語教師として11年間、教壇に立ちました。成績や受験といった枠組みの中で、子どもたちが発する言葉にならない悲鳴や、生きるエネルギーを失っていく姿を目の当たりにしてきました。
+                        </p>
+                        <p class="text-lg text-gray-700 mb-4">
+                            教育学、心理学、レジリエンスカウンセラーとしての学びは、**「今を安心して生きられない子どもに、未来を語る資格はない」**という確信に変わりました。
+                        </p>
+                        <p class="text-lg font-bold text-cocomo-green">
+                            「ここも」は、未来のための居場所ではなく、子どもが「今」を安心して生きるための、唯一無二の安全地帯でありたいと願っています。そして、親御さんのキャリアと心の健康を守り、社会全体で子どもを育む「共育」の輪を広げます。
+                        </p>
+                    </div>
+                </div>
+                <div class="mt-12 text-center">
+                    <a href="#contact" class="px-8 py-3 bg-gray-800 text-white rounded-full shadow-lg hover:bg-gray-700 transition duration-300">
+                        運営者の詳細をSNSで読む <i class="fas fa-external-link-alt ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <div class="divider max-w-5xl mx-auto"></div>
+
+        <!-- 9. よくある質問（FAQ） -->
+        <section id="faq" class="py-16 md:py-24 bg-lime-50">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h3 class="text-4xl font-extrabold text-gray-900 mb-12 text-center">
+                    よくあるご質問（FAQ）
+                </h3>
+
+                <div class="space-y-4">
+                    <!-- Q1 -->
+                    <details class="bg-white p-6 rounded-xl shadow-md cursor-pointer group border-l-4 border-cocomo-green">
+                        <summary class="flex justify-between items-center text-xl font-semibold text-gray-800 focus:outline-none">
+                            活動は具体的にどのようなことをするのですか？
+                            <i class="fas fa-chevron-down transform group-open:rotate-180 transition duration-300 text-cocomo-green"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-700">
+                            現在は、週1回公民館等で居場所を提供しています。活動は強制ではなく、子ども自身が決めます。AI学習サポート、ボードゲーム、読書、スタッフや仲間との対話、時にはただ静かに休む時間も大切にしています。
+                        </p>
+                    </details>
+                    <!-- Q2 -->
+                    <details class="bg-white p-6 rounded-xl shadow-md cursor-pointer group border-l-4 border-cocomo-green">
+                        <summary class="flex justify-between items-center text-xl font-semibold text-gray-800 focus:outline-none">
+                            費用はどれくらいかかりますか？
+                            <i class="fas fa-chevron-down transform group-open:rotate-180 transition duration-300 text-cocomo-green"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-700">
+                            現在（フェーズ1）は、多くのご家庭にご利用いただくため、金銭的負担を最小限に抑えた運営を心がけています。詳細な費用については、見学・説明会にてお話しさせていただきます。
+                        </p>
+                    </details>
+                    <!-- Q3 -->
+                    <details class="bg-white p-6 rounded-xl shadow-md cursor-pointer group border-l-4 border-cocomo-green">
+                        <summary class="flex justify-between items-center text-xl font-semibold text-gray-800 focus:outline-none">
+                            行政や企業の方からの協賛・応援は受け付けていますか？
+                            <i class="fas fa-chevron-down transform group-open:rotate-180 transition duration-300 text-cocomo-green"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-700">
+                            はい、積極的にお願いしております。特に、親の離職を防ぐための就労支援や、古民家改修に向けた空間・資金の協賛は、社会的リターンが大きい投資だと考えております。ぜひ<a href="#contact" class="text-cocomo-green font-bold hover:underline">お問い合わせセクション</a>よりご連絡ください。
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. 問い合わせ・次のアクション -->
+        <section id="contact" class="py-16 md:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h3 class="text-4xl font-extrabold text-gray-900 mb-4">
+                    あなたと「ここも」の、次のステップ。
+                </h3>
+                <p class="text-xl text-gray-600 mb-12 max-w-4xl mx-auto">
+                    子どもと保護者が安心して呼吸できる社会を、ご一緒につくりませんか？
+                </p>
+
+                <!-- アクションCTA -->
+                <div class="grid lg:grid-cols-3 gap-8">
+                    <!-- Action 1: 保護者向け -->
+                    <div class="p-8 bg-lime-50 rounded-2xl shadow-xl transition duration-300 hover:shadow-2xl border-t-4 border-cocomo-green">
+                        <i class="fas fa-users text-4xl text-cocomo-green mb-4"></i>
+                        <h4 class="text-2xl font-bold mb-3 text-gray-900">保護者の方：見学申し込み</h4>
+                        <p class="text-gray-700 mb-6">活動の様子や理念を、実際にお子さんと一緒に体験してください。</p>
+                        <a href="#" class="inline-block px-8 py-3 bg-cocomo-green text-white font-semibold rounded-full hover:bg-cocomo-green-dark transition duration-300">
+                            フォームから申し込む
+                        </a>
+                    </div>
+
+                    <!-- Action 2: 企業・行政・個人向け -->
+                    <div class="p-8 bg-white rounded-2xl shadow-xl transition duration-300 hover:shadow-2xl border-t-4 border-gray-600">
+                        <i class="fas fa-handshake text-4xl text-gray-600 mb-4"></i>
+                        <h4 class="text-2xl font-bold text-gray-900 mb-3">応援・協賛について</h4>
+                        <p class="text-gray-700 mb-6">社会的損失を防ぎ、持続可能なコミュニティ構築にご協力ください。</p>
+                        <a href="#" class="inline-block px-8 py-3 bg-gray-800 text-white font-semibold rounded-full hover:bg-gray-700 transition duration-300">
+                            協賛窓口へ連絡する
+                        </a>
+                    </div>
+
+                    <!-- Action 3: 情報発信 -->
+                    <div class="p-8 bg-lime-50 rounded-2xl shadow-xl transition duration-300 hover:shadow-2xl border-t-4 border-cocomo-green">
+                        <i class="fas fa-rss text-4xl text-cocomo-green mb-4"></i>
+                        <h4 class="text-2xl font-bold text-gray-900 mb-3">活動報告・日常の発信</h4>
+                        <p class="text-gray-700 mb-6">ここもの日常や、運営者の熱い想いをSNSで発信しています。</p>
+                        <div class="flex justify-center space-x-4">
+                            <a href="#" class="text-3xl text-gray-600 hover:text-pink-600 transition duration-300" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-3xl text-gray-600 hover:text-blue-600 transition duration-300" aria-label="Note"><i class="fas fa-pen-nib"></i></a>
+                            <a href="#" class="text-3xl text-gray-600 hover:text-gray-900 transition duration-300" aria-label="Threads"><i class="fab fa-threads"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>&copy; 2024 ここも (cocomo) All Rights Reserved.</p>
+            <p class="mt-2 text-gray-400">「安心」と「選択」を全ての子どもと保護者に。</p>
+        </div>
+    </footer>
+
+</body>
+</html>
